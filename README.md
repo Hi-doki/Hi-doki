@@ -9,7 +9,7 @@
   
 </div>
 
-### Stuff I like using/coding in:
+### Stuff I like using:
 - PowerShell
 - VSCode
 - Visual Studio (for C#)
