@@ -22,7 +22,7 @@
 
 Discord: `mi._.chiii`
 
-Email: `hi@michii.cat`
+Email: `michii@nekos.ca`
 
 
 
